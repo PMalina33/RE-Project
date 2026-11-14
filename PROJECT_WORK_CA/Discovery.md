@@ -33,10 +33,14 @@
 - staff: easy booking, availability, cancellations, updated information, facility rules
 - facility managers: availability, cancellations, facility rules, time, amount of bookings
 - IT: data updates, technical issues, queries, facility booking issues, security, user usability
-- users: easy booking, accessibility, updated information, facility rules, availability, booking requirements
+- customers: easy booking, accessibility, updated information, facility rules, availability, booking requirements
 - organisation management: amount of bookings, system updates, usability, accessibility, cancellations, facility rules
 ## Goals
-
+- system should make facility checks easier
+- system should allow individuals and groups to create a booking for a facility
+- system should protect the customers information, bookings and privacy securoty
+- system should be able to allow staff to manage and override bookings
+- system 
 ## Scope
 ## Candidate requirements (15 - 25)
 ## Requirement Surgery
