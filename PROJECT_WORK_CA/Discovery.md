@@ -47,7 +47,7 @@
 - system should reduce conflicting and duplicate facility bookings
 - system should improve management of cancellations and no-shows
 ## Scope
-# System will include:
+### System will include:
 - customers to register and manage their personal information
 - infomration about facilities provided
 - cancellation managemnet
@@ -55,13 +55,13 @@
 - send booking confirmations, cancellation updates and reminders
 - allow auathorised staff to manage bookings, update facility information and bookings
 - system will protect customer information and ensure is accessible and easy to use
-# Constraints:
+### Constraints:
 - budget
 - technology
 - training
 - data
 - processes
-# System won't include:
+### System won't include:
 - sporting competition events
 - finance
 - training programmes
