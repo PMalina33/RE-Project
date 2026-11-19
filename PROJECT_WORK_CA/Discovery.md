@@ -67,23 +67,23 @@
 - training programmes
 - sporting equipment
 ## Candidate requirements (15 - 25)
-FR1 - The system shall allow customers to creat an account
-FR2 - The system shall allow customers to log in and out of their account
-FR3 - The system shall allow customers to update details
-FR4 - The system shall display available facilities, pitches, halls and courts
-FR5 - The system shall allow customers to search for facilities
-FR6 - The system shall display available dates and times for a facility
-FR7 - The system shall allow customers to make facility bookings
-FR8 - The system shall prevent customers from booking facilities that are already reserved
-FR9 - The system shall allow customers to view their bookings
-FR10 - The system shall allow customers to cancel bookings
-FR11 - The system shall send reminders to customers before scheduled bookings
-FR12 - The system shall send booking confirmations
-FR13 - The system shall allow staff authority on managing, cancelling and booking facilities
-FR14 - The system shall record no-shows and cancelations
-FR15 - The system shall allow administrators to update facility information
-FR16 - The system shall allow facility managers to deny bookings
-NFR1 - The system shall require users to authenticate their accounts
-NFR2 - The system shall ensure personal information is only accessible to authorised users
-NFR3 - The system shall provide a simple and easy-to-understand booking process
-NFR4 - The system shall maintain accurate and consistent booking records
+- FR1 - The system shall allow customers to creat an account
+- FR2 - The system shall allow customers to log in and out of their account
+- FR3 - The system shall allow customers to update details
+- FR4 - The system shall display available facilities, pitches, halls and courts
+- FR5 - The system shall allow customers to search for facilities
+- FR6 - The system shall display available dates and times for a facility
+- FR7 - The system shall allow customers to make facility bookings
+- FR8 - The system shall prevent customers from booking facilities that are already reserved
+- FR9 - The system shall allow customers to view their bookings
+- FR10 - The system shall allow customers to cancel bookings
+- FR11 - The system shall send reminders to customers before scheduled bookings
+- FR12 - The system shall send booking confirmations
+- FR13 - The system shall allow staff authority on managing, cancelling and booking facilities
+- FR14 - The system shall record no-shows and cancelations
+- FR15 - The system shall allow administrators to update facility information
+- FR16 - The system shall allow facility managers to deny bookings
+- NFR1 - The system shall require users to authenticate their accounts
+- NFR2 - The system shall ensure personal information is only accessible to authorised users
+- NFR3 - The system shall provide a simple and easy-to-understand booking process
+- NFR4 - The system shall maintain accurate and consistent booking records
