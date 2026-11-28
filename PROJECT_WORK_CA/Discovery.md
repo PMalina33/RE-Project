@@ -67,7 +67,7 @@
 - training programmes
 - sporting equipment
 ## Candidate requirements (15 - 25)
-- FR1 - The system shall allow customers to creat an account
+- FR1 - The system shall allow customers to create an account
 - FR2 - The system shall allow customers to log in and out of their account
 - FR3 - The system shall allow customers to update details
 - FR4 - The system shall display available facilities, pitches, halls and courts
