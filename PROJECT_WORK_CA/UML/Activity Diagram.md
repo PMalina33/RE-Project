@@ -7,6 +7,7 @@
 - search for facilities/availability
 - select facility and time
 - confirm booking
+- choose different time/facility
 - recieve confirmation
 - view bookings
 - cancel booking
