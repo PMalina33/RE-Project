@@ -22,7 +22,7 @@
 - review booking requests
 - confirm booking/update details
 #### staff
-- reject booking and notify customer/users
+- notify customer/users
 - manage bookings, cancellations, no-shows
 - record details in system
 ## 4. Decision and Guards
