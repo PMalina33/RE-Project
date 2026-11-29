@@ -133,9 +133,6 @@
         <mxCell id="RsJqTbrsN5CL33jXHKGW-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1..*" vertex="1">
           <mxGeometry height="30" width="60" x="940" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="RsJqTbrsN5CL33jXHKGW-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1..*" vertex="1">
-          <mxGeometry height="30" width="60" x="790" y="240" as="geometry" />
-        </mxCell>
         <mxCell id="RsJqTbrsN5CL33jXHKGW-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1..*" vertex="1">
           <mxGeometry height="30" width="60" x="738" y="177" as="geometry" />
         </mxCell>
