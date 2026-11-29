@@ -1,4 +1,3 @@
-## Stakeholders
 ## Needs
 #### customer/users:
 - create bookings
