@@ -40,16 +40,16 @@ FR16 – the system shall allow facility managers to deny bookings
 - manage system updates
 - monitor system usage
 ## Unknowns / Questions
-Can customers book facilities without creating an account?
-Can customers book facilities for groups or only themselves?
-How far in advance can customers make bookings?
-Do all bookings require facility manager approval?
-How much notice must customers give when cancelling a booking?
-What happens when a customer repeatedly fails to attend a booking?
-Which staff members have permission to cancel or change bookings?
-How often should facility availability and information be updated?
-What booking information should organisation management be able to access?
-What security permissions should IT staff have?
+- Can customers book facilities without creating an account?
+- Can customers book facilities for groups or only themselves?
+- How far in advance can customers make bookings?
+- Do all bookings require facility manager approval?
+- How much notice must customers give when cancelling a booking?
+- What happens when a customer repeatedly fails to attend a booking?
+- Which staff members have permission to cancel or change bookings?
+- How often should facility availability and information be updated?
+- What booking information should organisation management be able to access?
+- What security permissions should IT staff have?
 ## Reflection
 - creating the use case diagram helped identify how the different stakeholders interact with the proposed Community Sports & Activity Booking System. It also helped organise the functional requirements into specific system activities and identify the responsibilities of each actor
 - the diagram highlights the main booking processes, including searching for facilities, checking availability, making bookings, cancellations and managing facility information. It also shows that staff and facility managers require different permissions depending on their responsibilities
